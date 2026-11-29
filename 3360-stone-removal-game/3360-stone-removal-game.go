@@ -4,7 +4,7 @@ func canAliceWin(n int) bool {
   res := true
   
   for n >= value {
-       n = n - value
+       n -=value
        value--
 
        res = !res
