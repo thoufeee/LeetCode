@@ -210,6 +210,7 @@
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/thoufeee/LeetCode/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [1651-shuffle-string](https://github.com/thoufeee/LeetCode/tree/master/1651-shuffle-string) |
 | [1678-goal-parser-interpretation](https://github.com/thoufeee/LeetCode/tree/master/1678-goal-parser-interpretation) |
+| [1844-replace-all-digits-with-characters](https://github.com/thoufeee/LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1894-merge-strings-alternately](https://github.com/thoufeee/LeetCode/tree/master/1894-merge-strings-alternately) |
 | [1944-truncate-sentence](https://github.com/thoufeee/LeetCode/tree/master/1944-truncate-sentence) |
 | [2027-minimum-moves-to-convert-string](https://github.com/thoufeee/LeetCode/tree/master/2027-minimum-moves-to-convert-string) |
