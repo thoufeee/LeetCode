@@ -1,7 +1,5 @@
 func isPrefixString(s string, words []string) bool {
 
-    res := false
-
     s2 := ""
 
     for _,val:= range words {
@@ -12,5 +10,5 @@ func isPrefixString(s string, words []string) bool {
             }
     }
     
-    return res
+    return false
 }
