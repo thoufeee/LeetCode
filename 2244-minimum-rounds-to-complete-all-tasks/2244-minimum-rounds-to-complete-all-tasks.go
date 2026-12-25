@@ -1,16 +1,14 @@
 func minimumRounds(tasks []int) int {
 
-hash := make(map[int]int)
+    hash := make(map[int]int)
 
-res := 0
-
-for _, val := range tasks {
+    for _, val := range tasks {
 	hash[val]++
-}
+    }
 
-fmt.Println(hash)
+    res := 0
 
-for _, c := range hash {
+    for _, c := range hash {
 
 	if c == 1 {
 		return -1
@@ -30,7 +28,7 @@ for _, c := range hash {
 
 		res += rounds
 	}
-}
+    }
 
-  return res
+    return res
 }
