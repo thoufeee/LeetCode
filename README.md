@@ -197,6 +197,7 @@
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/thoufeee/LeetCode/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
 | [3581-the-two-sneaky-numbers-of-digitville](https://github.com/thoufeee/LeetCode/tree/master/3581-the-two-sneaky-numbers-of-digitville) |
 | [3870-count-commas-in-range](https://github.com/thoufeee/LeetCode/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/thoufeee/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -235,6 +236,7 @@
 | [3811-reverse-degree-of-a-string](https://github.com/thoufeee/LeetCode/tree/master/3811-reverse-degree-of-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/thoufeee/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [3884-first-matching-character-from-both-ends](https://github.com/thoufeee/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/thoufeee/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -254,6 +256,7 @@
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/thoufeee/LeetCode/tree/master/3555-final-array-state-after-k-multiplication-operations-i) |
 | [3811-reverse-degree-of-a-string](https://github.com/thoufeee/LeetCode/tree/master/3811-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/thoufeee/LeetCode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/thoufeee/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
