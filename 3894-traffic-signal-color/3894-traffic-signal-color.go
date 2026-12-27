@@ -4,10 +4,8 @@ func trafficSignal(timer int) string {
          return "Green"
     }else if timer == 30 {
           return "Orange"
-    }else if  timer > 30 {
-        if timer <= 90 {
+    }else if  timer > 30 && timer <= 90 {
            return "Red"
-        }
     }
          return "Invalid"
     
