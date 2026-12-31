@@ -433,4 +433,8 @@
 |  |
 | ------- |
 | [3010-divide-an-array-into-subarrays-with-minimum-cost-i](https://github.com/thoufeee/LeetCode/tree/master/3010-divide-an-array-into-subarrays-with-minimum-cost-i) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/thoufeee/LeetCode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
