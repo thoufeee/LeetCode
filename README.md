@@ -301,6 +301,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/thoufeee/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/thoufeee/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/thoufeee/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/thoufeee/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/thoufeee/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/thoufeee/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 ## Divide and Conquer
@@ -437,4 +438,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/thoufeee/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/thoufeee/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
