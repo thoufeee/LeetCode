@@ -7,7 +7,7 @@
  */
 
 func firstBadVersion(n int) int {
-     left, right := 1, n
+    left, right := 1, n
 
     for left < right {
         mid := left + (right-left)/2
@@ -19,6 +19,5 @@ func firstBadVersion(n int) int {
         }
     }
 
-    return left
-    
+       return left
 }
